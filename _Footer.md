@@ -1,0 +1,1 @@
+all content (c)2017 Andrew Augustine, unless stated otherwise
