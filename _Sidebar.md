@@ -1,1 +1,3 @@
-i have no idea how many chapters there will be, but i can tell you that my brain hurts.
+lmao not sure if i'll ever get around to finishing this.
+
+re:switched is where it's at now
